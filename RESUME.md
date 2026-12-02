@@ -199,4 +199,4 @@ _August 2025_
 
 ---
 
-Interested in working together? Let's talk: [przemyslawkowalski01pk@gmail.com](mailto:przemyslawkowalski01pk@gmail.com?subject=Job%20Offer%20-%20Full-Stack%20.NET%20Engineer)
+Interested in working together? Let's connect: [Message me on LinkedIn](https://linkedin.com/in/przemyslaw-kowalski-pk)
