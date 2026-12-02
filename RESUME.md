@@ -47,7 +47,7 @@ _Jan 2026 – Present_
 Angular 19 • Tailwind
 
 **Backend:**  
-.NET 8 • PostgreSQL
+.NET 8 • .NET 10 • PostgreSQL
 
 **Cloud:**  
 AWS (EC2, ELB, CloudWatch, DynamoDB, Redis, Cron)
@@ -56,13 +56,13 @@ AWS (EC2, ELB, CloudWatch, DynamoDB, Redis, Cron)
 Microservices • Microfrontends
 
 **DevOps:**  
-Bamboo • Octopus • New Relic • Wiz
+Bamboo • Octopus • New Relic • Wiz • Splunk • Synthetic monitoring
 
 **Project Management:**  
 Jira • Bitbucket • Confluence
 
 **AI:**  
-GitHub Copilot
+GitHub Copilot • Claude Code
 
 ### Full-Stack Web Engineer
 
