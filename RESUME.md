@@ -5,7 +5,6 @@
 
 Full-Stack .NET Engineer
 
-📧 [przemyslawkowalski01pk@gmail.com](mailto:przemyslawkowalski01pk@gmail.com?subject=Job%20Offer%20-%20Full-Stack%20.NET%20Engineer)  
 💼 [LinkedIn](https://linkedin.com/in/przemyslaw-kowalski-pk)  
 🔗 [GitHub](https://github.com/PrzemyslawKowalskiPK)
 
