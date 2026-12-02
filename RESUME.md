@@ -40,6 +40,7 @@ _Jan 2026 – Present_
 - Working in a Scrum environment, cooperating closely with QA and Product Owners.
 - Cooperating with other teams regarding serviced dependencies to align work management and timelines.
 - Cooperating with the DevOps team to manage infrastructure and ensure proper application configuration.
+- Managing and helping interns, supporting their onboarding and development within the team.
 
 **Tools & tech:**
 
